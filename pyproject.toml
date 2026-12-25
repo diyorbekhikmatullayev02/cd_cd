@@ -8,6 +8,11 @@ dependencies = [
     "fastapi[standard]>=0.168.4",
 ]
 
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
 [project.scripts]
 cd-cd = "cd_cd:main"
 
