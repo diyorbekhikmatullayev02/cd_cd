@@ -1,0 +1,58 @@
+# Git metadata
+.git
+.gitignore
+.gitattributes
+
+# Python virtual environments and caches
+.venv
+venv
+ENV
+env
+__pycache__
+*.py[cod]
+*$py.class
+.pytest_cache
+.mypy_cache
+.ruff_cache
+.pyre
+.pytype
+.cache
+
+# Build and packaging artifacts
+build
+dist
+*.egg-info
+*.egg
+.eggs
+wheels
+pip-wheel-metadata
+
+# Test and coverage output
+.coverage
+.coverage.*
+coverage.xml
+htmlcov
+.tox
+.nox
+nosetests.xml
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+!.env.template
+.python-env
+.vscode
+.idea
+
+# Logs and OS-generated files
+*.log
+.DS_Store
+Thumbs.db
+
+# Docker files
+Dockerfile*
+docker-compose*.yml
+docker-compose*.yaml
+compose*.yml
+compose*.yaml
