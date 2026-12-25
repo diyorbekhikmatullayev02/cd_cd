@@ -11,4 +11,4 @@ def read_root() -> dict[str, str]:
 
 @app.get("/health", tags=["health"])
 def health_check() -> dict[str, str]:
-    return {"status": "ok"}
+    return {"status": "0k"}
